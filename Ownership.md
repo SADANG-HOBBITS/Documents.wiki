@@ -1,6 +1,8 @@
 #### 1. mutable borrow와 immutable borrow의 차이
 C++의 read lock, write lock과 같다. immutable borrow일 때는 read는 가능
 
+***
+
 #### 2. 변수선언시 mut 키워드 위치에 따른 의미분석
 > let mut x = 3;  
 > let y = &mut x;  
