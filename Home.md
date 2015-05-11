@@ -1,1 +1,1 @@
-Welcome to the Documents wiki!
+[[스터디]]
