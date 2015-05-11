@@ -1,3 +1,9 @@
+###### 참조링크
+* [공홈](http://doc.rust-lang.org/1.0.0-beta.4/book/ownership.html)
+* [borrow와 lifetime 분석글](http://arthurtw.github.io/2014/11/30/rust-borrow-lifetimes.html)
+
+***
+
 #### 1. mutable borrow와 immutable borrow의 차이
 C++의 read lock, write lock과 같다. immutable borrow일 때는 read는 가능
 
